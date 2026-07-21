@@ -1,0 +1,7 @@
+{
+  "utterance": "platform patch",
+  "intent_type": "PlatformPatchIntent",
+  "intent": {
+    "PlatformPatch": "platform patch"
+  }
+}
